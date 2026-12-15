@@ -48,6 +48,11 @@ vim.keymap.set("n", "<leader>ll", require("config.statuscolumn").toggle, {
     desc = "toggle relative line numbers"
 })
 
+local multicursor_ns = vim.api.nvim_create_namespace("nvim.multicursor")
+vim.keymap.set("n", "<leader>mc", function()
+    vim.api.nvim_buf_clear_namespace(0, multicursor_ns, 0, -1)
+end, { desc = "clear multiple cursors" })
+
 -- next diagnostic
 vim.keymap.set("n", "[j", function() vim.diagnostic.jump({ count = 1, float = true }) end, {
     desc = "go to next diagnostic"
