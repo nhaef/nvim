@@ -19,7 +19,7 @@ return {
                 },
             })
 
-            -- resizing splits (also works from terminal mode, e.g. sidekick's CLI terminal)
+            -- resizing splits (also works from terminal mode, e.g. the opencode terminal)
             vim.keymap.set({ 'n', 't' }, '<A-h>', smart_splits.resize_left)
             vim.keymap.set({ 'n', 't' }, '<A-j>', smart_splits.resize_down)
             vim.keymap.set({ 'n', 't' }, '<A-k>', smart_splits.resize_up)
